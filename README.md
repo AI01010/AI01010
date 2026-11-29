@@ -6,28 +6,28 @@
       Ashraful Islam
     </a>
   </h1>
-  <p><em>Software Developer · AI/ML · Prev AI Engineer & SDE Intern @ Gainwell Technologies · Lifelong Learner</em></p>
-  <!--MS CS (Intelligent Systems) @ UT Dallas · BS CS, Magna Cum Laude · -->
-  <!--img src="https://github-readme-stats.vercel.app/api?username=AI01010&show_icons=true&theme=radical" alt="Ashraful's GitHub stats" width="45%" />
-  <img src="https://streak-stats.demolab.com?user=AI01010&theme=radical" alt="GitHub Streak" width="45%"/-->
+  <p><em>Software Developer · AI/ML/DL/DS · DS AI Engineer @ GwT · Lifelong Learner</em></p>
+  
 </div>
 
 ---
-<!--
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=AI01010)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AI01010)](https://github.com/AI01010)
---->
 
 ### 🚀 About Me
 
-<!-- 🎓 **MS CS (Intelligent Systems)** @ **UT Dallas** (May 2027) · **BS CS, Magna Cum Laude** (GPA 3.95/4.00, May 2026) -->
-- 🧠 **Passionate about AI, full-stack apps, and improving society and healthcare through technology**
-- 💡 I enjoy **problem-solving, clean design, and working across the full stack**
-- 💻 **AI Engineering Intern** @ **Gainwell Technologies** (Summer 2026) · **Previously: Software Developer Intern** @ **Gainwell Technologies** (Summer 2025)
-- 🤖 Led a **33-member cross-functional team** to ship an internal **AI release-notes assistant** (Azure DevOps + GitHub + SharePoint) with a projected **$2M+ annual savings**, and improved **SNAP Benefits Integrity ML models** on **Databricks** (**+5.4% F1**)
-- 🏆 1st Place: **HackReason 2025** (Autis(CASP)) · **Khidmah CS Consultancy** (Client Masjid Website) · **2x Gainwell** (Innovation Competition 2025 · Intern Capstone 2026)
-- 📄 Co-author, **Formal Verification in Integrated Avionics Systems** · AIAA Region IV Student Conference 2026 (s(CASP) + CLP(Q), DO-178C)
+- 🧠 **Passionate about AI, full-stack apps, and the healthcare technology sector**
+- 💻 **DS AI Engineer** @ **Gainwell Technologies** (Summer 2026) · **Previously: AI & SDE Intern** @ **Gainwell Technologies** (SU 2026, SU 2025)
+- 🏆 1st Place: **2x Gainwell** (Intern Capstone 2026, Innovation Competition 2025) · **HackReason 2025** (Autis(CASP)) · **Khidmah CS Consultancy** (Client Masjid Website)
+- 📄 Co-author, **Formal Verification in Integrated Avionics Systems** · AIAA Region IV Student Conference 2026 (s(CASP) + CLP(Q))
+
+---
+
+### 📫 Online Portfolios
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraful-islam-cs/)
+[![Devpost](https://img.shields.io/badge/Devpost-013D57.svg?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/AI01010)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ai01010.github.io/Ashraful_Islam/)
+[![GWT GitHub 25](https://img.shields.io/badge/GWT_GitHub_25-00EEAE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshrafulIslam25)
+[![GWT GitHub 26++_](https://img.shields.io/badge/GWT_GitHub_26-00EEAE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshrafulIslamGWT)
 
 ---
 
@@ -117,38 +117,21 @@
 
 <!---
 
-### 🌟 Featured Projects
-
-- 🕌 **[Client Masjid Website](https://ai01010.github.io/Ashraful_Islam/#projects)** · 1st Place Khidmah CS Consultancy · Next.js + Prisma + Supabase, 3-step cascading data layer over 9 models
-- 🩺 **[MedVisor](https://ai01010.github.io/Ashraful_Islam/#projects)** · Parallel multi-agent clinical diagnostics (Google ADK + Gemini 2.5 Flash), grounded on WHO ICD-11 + openFDA, MCP server on Cloud Run
-- 🏆 **[Autis(CASP)](https://devpost.com/software/autis-casp)** · 1st Place HackReason 2025 · s(CASP) + Gemini, DSM-5 grounded autism screening
-- 💧 **[AquaScan](https://devpost.com/software/aquascan-qjv2gu)** · Best First-Time Hackers @ HackSMU VII · Gemini computer vision over Mapbox satellite imagery, FastAPI backend
-- ✈️ **Formal Verification in Integrated Avionics Systems** · AIAA Region IV 2026 paper · s(CASP) + CLP(Q), DO-178C correctness-by-construction
-- 🎓 **[ImmerseAI](https://github.com/AI01010/ImmerseAI)** · HackAI 2026 · 3-agent Google ADK learning-path generator with s(CASP) validation
-- 🐾 **[PawPal+ AI](https://github.com/AI01010/applied-ai-system-scheduler-ai110)** · RAG pet-care scheduler, ChromaDB + 3-tier LLM cascade, 107 unit tests
-- 🧠 **[360° VR FoV Prediction](https://github.com/AI01010/FoV_ML_spatial_audio_prediction)** · CNN over 40B+ samples, 144-class head-orientation prediction
-- 📊 **CS 6350 Big Data** · Kafka + Spark Streaming NER pipeline with ELK on Docker, GraphFrames PageRank, ALS friend recommendation, Naive Bayes from scratch
--->
-
 <!--
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=AI01010)](https://github.com/anuraghazra/github-readme-stats)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AI01010)](https://github.com/AI01010)
+--->
+
+<!--img src="https://github-readme-stats.vercel.app/api?username=AI01010&show_icons=true&theme=radical" alt="Ashraful's GitHub stats" width="45%" />
+  <img src="https://streak-stats.demolab.com?user=AI01010&theme=radical" alt="GitHub Streak" width="45%"/
+
 
 ### 📈 GitHub Activity
 
 GitHub Contribution Graph
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AI01010&theme=github-compact" width="100%"-->
 
----
-
-### 📫 My Online Portfolios
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraful-islam-cs/)
-[![Devpost](https://img.shields.io/badge/Devpost-013D57.svg?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/AI01010)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ai01010.github.io/Ashraful_Islam/)
-[![GWT GitHub 25](https://img.shields.io/badge/GWT_GitHub_25-00EEAE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshrafulIslam25)
-[![GWT GitHub 26](https://img.shields.io/badge/GWT_GitHub_26-00EEAE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshrafulIslamGWT)
-
-<!--[![Portfolio](https://img.shields.io/badge/Website-1E90FF?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://ai01010.github.io/Ashraful_Islam/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=icloud&logoColor=white)](https://ai01010.github.io/Ashraful_Islam/) -->
 ---
 
 > 🧠 _"AI might not be my middle name, but it is my initials. I aspire to use my talents to benefit society through excellent leadership, service, and innovative IT solutions."_
