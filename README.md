@@ -6,7 +6,7 @@
       Ashraful Islam
     </a>
   </h1>
-  <p><em>Software Developer · AI/ML/DL/DS · DS AI Engineer @ GwT · Lifelong Learner</em></p>
+  <p><em>AI / ML · DS AI Engineer @ GWT · Software Developer · Lifelong Learner</em></p>
   
 </div>
 
@@ -15,7 +15,7 @@
 ### 🚀 About Me
 
 - 🧠 **Passionate about AI, full-stack apps, and the healthcare technology sector**
-- 💻 **DS AI Engineer** @ **Gainwell Technologies** (Summer 2026) · **Previously: AI & SDE Intern** @ **Gainwell Technologies** (SU 2026, SU 2025)
+- 💻 **Data Science AI Engineer** @ **Gainwell Technologies** · **Previously: AI & SDE Intern** @ **Gainwell Technologies** (SU 2026 & SU 2025)
 - 🏆 1st Place: **2x Gainwell** (Intern Capstone 2026, Innovation Competition 2025) · **HackReason 2025** (Autis(CASP)) · **Khidmah CS Consultancy** (Client Masjid Website)
 - 📄 Co-author, **Formal Verification in Integrated Avionics Systems** · AIAA Region IV Student Conference 2026 (s(CASP) + CLP(Q))
 
